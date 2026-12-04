@@ -10,6 +10,10 @@
 
 <!-- SOCIAL BADGES -->
 <p align="center">
+  <a href="https://vignesh28102006.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Engineering%20Library-D2372A?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0a0e27" alt="Portfolio"/>
+  </a>
+  &nbsp;
   <a href="https://github.com/vignesh28102006">
     <img src="https://img.shields.io/badge/GitHub-vignesh28102006-00d4ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0e27" alt="GitHub"/>
   </a>
@@ -35,28 +39,31 @@ class Developer:
             "Full-Stack Architect",
             "AI Engineer"
         ]
-        self.location = "India 🇮🇳"
-        self.education = "B.Tech Computer Science"
+        self.location = "Coimbatore, India 🇮🇳"
+        self.education = "B.Tech CSE · Amrita Vishwa Vidyapeetham (2024–2028)"
+        self.portfolio = "https://vignesh28102006.github.io/portfolio/"
 
     def tech_stack(self):
         return {
             "frontend": [
                 "React",
                 "Next.js",
-                "JavaScript",
-                "HTML/CSS"
+                "TypeScript",
+                "JavaScript"
             ],
             "backend": [
                 "Python",
-                "FastAPI",
+                "Node.js",
+                "Express",
                 "PostgreSQL",
+                "Redis",
                 "Supabase"
             ],
-            "cloud_ai": [
-                "Docker",
-                "Git",
-                "Gemini API",
-                "Linux"
+            "ml_ai": [
+                "PyTorch",
+                "Scikit-learn",
+                "XGBoost",
+                "Gemini API"
             ]
         }
 
@@ -68,6 +75,21 @@ class Developer:
             "⚡ Debugging with coffee ☕"
         ]
 ```
+
+### 📚 Interactive Portfolio & Featured Projects
+> Explore the interactive 3D bookshelf experience: **[vignesh28102006.github.io/portfolio](https://vignesh28102006.github.io/portfolio/)**
+
+- **[PulseSentry](https://github.com/vignesh28102006/pulse-sentry)** — Home-care telemetry & alerting prototype with NEWS2 risk scoring, resilient edge buffering, and offline alerts (`Node.js`, `React`, `PostgreSQL`, `Redis`).
+- **[Academic Command Center](https://github.com/vignesh28102006/academic-command-center)** — WhatsApp academic deadline intelligence using a Tampermonkey collector, Gemini extraction, Supabase, and Notion sync (`Next.js`, `TypeScript`, `Supabase`, `Gemini API`).
+- **[CardioSense](https://github.com/vignesh28102006/Heart-Attack-Prediction)** — End-to-end heart-disease prediction on the UCI Cleveland dataset comparing Logistic Regression, Random Forest, and XGBoost (`Python`, `Scikit-learn`, `XGBoost`, `Streamlit`).
+- **[C2PA AI Detector](https://github.com/vignesh28102006/c2pa-ai-detector)** — Faculty-supervised research combining C2PA cryptographic provenance with CNN, EfficientNet, and frequency-domain ensembles (`Python`, `PyTorch`, `Computer Vision`).
+- **[AegisTrace](https://github.com/vignesh28102006/aegis-trace)** — Explainable intrusion detection, multi-source log forensics, and MITRE ATT&CK incident correlation.
+
+### 🏆 Achievements & Certifications
+- **Top 40 Selection** — Campus MSME Innovation Initiative (Amrita Vishwa Vidyapeetham)
+- **Supervised Machine Learning: Regression and Classification** — DeepLearning.AI & Stanford University, Coursera (2025)
+- **Advanced Learning Algorithms** — DeepLearning.AI & Stanford University, Coursera (2025)
+- **Unsupervised Learning, Recommenders, Reinforcement Learning** — DeepLearning.AI & Stanford University, Coursera (2025)
 
 ### 🔥 Streak Stats
 <p align="center">
@@ -96,6 +118,10 @@ Build useful software, explore emerging technologies, contribute to open source,
 
 ### ⚡ Open to Internships, Collaborations & Research
 <p align="center">
+  <a href="https://vignesh28102006.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Visit-My%20Portfolio-D2372A?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0a0e27" alt="Visit Portfolio"/>
+  </a>
+  &nbsp;
   <a href="mailto:vigneshvasala2810@gmail.com">
     <img src="https://img.shields.io/badge/Contact-vigneshvasala2810@gmail.com-00d4ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0e27" alt="Contact"/>
   </a>
