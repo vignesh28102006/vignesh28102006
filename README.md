@@ -79,6 +79,8 @@ class Developer:
 ### 📚 Interactive Portfolio & Featured Projects
 > Explore the interactive 3D bookshelf experience: **[vignesh28102006.github.io/portfolio](https://vignesh28102006.github.io/portfolio/)**
 
+- **[DiffLens](https://github.com/vignesh28102006/difflens)** — Pull request analysis that maps code changes to affected callers, tests, and deployment surfaces.
+- **[Movie Ticket Alert](https://github.com/vignesh28102006/movie-ticket-alert)** — Movie ticket availability alerts with city, language, and theatre filters.
 - **[PulseSentry](https://github.com/vignesh28102006/pulse-sentry)** — Home-care telemetry & alerting prototype with NEWS2 risk scoring, resilient edge buffering, and offline alerts (`Node.js`, `React`, `PostgreSQL`, `Redis`).
 - **[Academic Command Center](https://github.com/vignesh28102006/academic-command-center)** — WhatsApp academic deadline intelligence using a Tampermonkey collector, Gemini extraction, Supabase, and Notion sync (`Next.js`, `TypeScript`, `Supabase`, `Gemini API`).
 - **[CardioSense](https://github.com/vignesh28102006/Heart-Attack-Prediction)** — End-to-end heart-disease prediction on the UCI Cleveland dataset comparing Logistic Regression, Random Forest, and XGBoost (`Python`, `Scikit-learn`, `XGBoost`, `Streamlit`).
