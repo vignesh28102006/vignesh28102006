@@ -1,4 +1,4 @@
-![Vasala Vignesh’s Engineering Library. Four book spines represent LumiNet, AegisTrace, CareerElevate, and CardioSense.](.github/assets/library-cover.jpg)
+![Vasala Vignesh’s Engineering Library, with book spines for AegisTrace, DiffLens, EventRelay, FlightLens, MeterPay, and Orbit Convert.](.github/assets/library-cover.jpg)
 
 I’m a computer science student at **Amrita Vishwa Vidyapeetham** (2024–2028) in Coimbatore. I build full-stack applications, experiment with applied machine learning, and like making the decisions inside a system easy to inspect.
 
@@ -8,14 +8,18 @@ I’m a computer science student at **Amrita Vishwa Vidyapeetham** (2024–2028)
 
 | Pinned project | What you’ll find |
 | :-- | :-- |
-| [**LumiNet**](https://github.com/vignesh28102006/DAA-Light-up) | An Akari puzzle game with a CPU opponent that tracks its search performance. · `JavaFX` |
 | [**AegisTrace**](https://github.com/vignesh28102006/aegis-trace) | A forensic workspace that connects security alerts to an incident timeline and its source logs. · `React` `Node.js` |
-| [**CareerElevate**](https://github.com/vignesh28102006/career_elevate) | A career assessment app with Gemini-powered recommendations, education pathways, and job search. · `TypeScript` `Gemini` |
-| [**CardioSense**](https://github.com/vignesh28102006/Heart-Attack-Prediction) | An educational heart-disease classification study with an interactive model comparison. · `Python` `Streamlit` |
+| [**DiffLens**](https://github.com/vignesh28102006/difflens) | Pull request analysis that maps code changes to affected callers, tests, and deployment surfaces. · `Python` `Tree-sitter` |
+| [**EventRelay**](https://github.com/vignesh28102006/EventRelay) | A webhook delivery service with retries, dead-letter replay, and a reproducible worker-crash recovery demo. · `Java` `Kafka` |
+| [**FlightLens**](https://github.com/vignesh28102006/FlightLens) | A flight analytics dashboard with a validated query language and reproducible benchmarks on 1.65 million records. · `Spring Boot` `React` |
+| [**MeterPay**](https://github.com/vignesh28102006/MeterPay) | A usage-based billing simulator with invoice generation and a double-entry journal. · `Spring Boot` `PostgreSQL` |
+| [**Orbit Convert**](https://github.com/vignesh28102006/OrbitConvert) | A downloadable desktop app for local document conversion, compression, and merging. · `Python` |
 
 ## More projects
 
-- [**DiffLens**](https://github.com/vignesh28102006/difflens) maps pull request changes to affected callers, tests, and deployment surfaces.
+- [**LumiNet**](https://github.com/vignesh28102006/DAA-Light-up) is a JavaFX Akari puzzle game with a CPU opponent and search metrics.
+- [**CareerElevate**](https://github.com/vignesh28102006/career_elevate) combines career assessments, education pathways, and Gemini recommendations.
+- [**CardioSense**](https://github.com/vignesh28102006/Heart-Attack-Prediction) compares heart-disease classifiers in an educational Streamlit dashboard.
 - [**Movie Ticket Alert**](https://github.com/vignesh28102006/movie-ticket-alert) tracks ticket availability by city, language, and theatre.
 - [**PulseSentry**](https://github.com/vignesh28102006/pulse-sentry) explores home-care telemetry, edge buffering, and offline alerts.
 - [**Academic Command Center**](https://github.com/vignesh28102006/academic-command-center) extracts academic deadlines from WhatsApp and syncs them to Notion.
